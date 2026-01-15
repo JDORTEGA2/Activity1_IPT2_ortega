@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* BACKGROUND WITH FALLBACK */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("picture.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-color: #121212; /* fallback */
+}
+
+/* GLASS CONTAINER */
+.container {
+    width: 92%;
+    max-width: 1100px;
+    height: 90vh;
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+/* NAV */
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    margin-left: 20px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+nav button:hover,
+nav button.active {
+    opacity: 1;
+    border-bottom: 2px solid white;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    margin-top: 30px;
+    position: relative;
+}
+
+/* SECTIONS */
+.section {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: 0.5s ease;
+    pointer-events: none;
+    color: white;
+}
+
+.section.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+}
+
+/* LISTS */
+ul {
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* PROJECTS */
+.project {
+    margin-bottom: 18px;
+    padding-left: 12px;
+    border-left: 3px solid white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    color: white;
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<header>
+    <h1>[John David Ortega]</h1>
+    <nav>
+        <button class="tab active" onclick="showSection('about', this)">About</button>
+        <button class="tab" onclick="showSection('skills', this)">Skills</button>
+        <button class="tab" onclick="showSection('projects', this)">Projects</button>
+    </nav>
+</header>
+
+<div class="content">
+
+<!-- ABOUT -->
+<div class="section active" id="about">
+    <div class="about">
+        <img src="5512.png"alt="My Photo">
+        <div>
+            <h2>Who I Am</h2>
+            <p>
+                Ako ay isang BSIT student na nag-aaral sa OMSC mamburao at meron ako isang hangarin sa buhay at yun ay ang aking pangarap na makapagtapos ng aking pag-aaral at makahanap ng  magandang trabaho at magbahagi ng aking mga natutunan sa mga nag-aaral parin po.
+            </p>
+
+            <h3>🏆 Biggest Accomplishment</h3>
+            <p>
+                Staying consistent in learning programming instead of quitting.
+            </p>
+
+            <h3>🚀 Interests</h3>
+            <ul>
+                <li>Web Development</li>
+                <li>Mobile Apps</li>
+                <li>Artificial Intelligence</li>
+                <li>networking</li>
+
+            </ul>
+        </div>
+        
+</div>
+<br>
+  <div class="Reflection">
+    <h2>Reflection</h2>
+<p>a. What technologies did you use and why?</p>
+<p>> Ang mga technogies na ginamit ko ay ang HTML, CSS, JS dahil mas smooth siya gamitin</p>
+<br>
+<p>b. Which parts of the portfolio were easiest for you?</p>
+<p>> To emphasis on  structure on contents or the Portfolio</p>
+<br>
+<p>c. Which parts were most challenging?</p>
+<p>> Para sa akin ang medyo nahihirapan ako sa paggawa ng js dahil pagminsan hindi maggana ang mga ibang parts sa loob ng Home</p>
+<br>
+<p>d. What technologies are you most interested in learning?</p>
+<p>> Ang pinaka-interesado kung matutunan ay ang paggamit ng computer at mobile phone  at information technogies lalo na ang web development programming at networking</p>
+<br>
+<p>e. What kind of applications do you want to build in the future?</p>
+<p>> Kung ako  ay gagawa ng  applications ang gusto ko ay ang web-based at mobile applications na kapaki-pakinabang sa pang araw araw.</p>
+    </div>
+
+        </div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+    <h2>Skills</h2>
+
+    <h3>💻 Programming Languages</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        
+    </ul>
+
+    <h3>🛠 Tools & Platforms</h3>
+    <ul>
+        <li>VS Code</li>
+        <li>Git & GitHub</li>
+        <li>Responsive Design</li>
+        <li>Browser DevTools</li>
+    </ul>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Personal Portfolio</h3>
+        <p>Designed and built a smooth self-improvement portfolio.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+    </div>
+
+    <div class="project">
+        <h3>JavaScript Practice App</h3>
+        <p>Interactive DOM manipulation practice.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JS</p>
+    </div>
+
+    <div class="project">
+        <h3>Academic Web Project</h3>
+        <p>Simple responsive website for coursework.</p>
+        <p><strong>Tech:</strong> HTML, CSS</p>
+    </div>
+</div>
+
+</div>
+
+<footer>
+    Built with growth & consistency 🌱
+</footer>
+
+</div>
+
+<script>
+function showSection(id, button) {
+    document.querySelectorAll(".section").forEach(sec =>
+        sec.classList.remove("active")
+    );
+
+    document.querySelectorAll(".tab").forEach(btn =>
+        btn.classList.remove("active")
+    );
+
+    document.getElementById(id).classList.add("active");
+    button.classList.add("active");
+}
+</script>
+
+</body>
+</html>
